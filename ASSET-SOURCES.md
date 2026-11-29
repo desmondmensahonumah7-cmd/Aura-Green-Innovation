@@ -1,11 +1,16 @@
 # Image sources
 
-## Images added for the agriculture sections
+## Images used for the agriculture sections
 
 - **Crop and farm sections:** “Farmer tending to plants in a sunny agriculture field,” by VINVIVU, 4608 × 2592. Used in the homepage Agriculture card, Agriculture page hero, Crop Production, Fertilizer & Farm Inputs, and the farm contact banner. [Pexels photo page](https://www.pexels.com/photo/farmer-tending-to-plants-in-a-sunny-agriculture-field-35301582/)
-- **Livestock Management and Animal Feed Supply:** “Cattle on Farm,” by Mark Stebnicki, 4204 × 2364. [Pexels photo page](https://www.pexels.com/photo/cattle-on-farm-9491815/)
+- **Livestock Management:** “Cattle on Farm,” by Mark Stebnicki, 4204 × 2364. [Pexels photo page](https://www.pexels.com/photo/cattle-on-farm-9491815/)
+- **Animal Feed Supply:** “Chickens feeding on grain in Goiania farm.” [Pexels photo page](https://www.pexels.com/photo/chickens-feeding-on-grain-in-goiania-farm-32653692/)
+- **Fertilizer & Farm Inputs:** “Farmer spreading fertilizer in green field.” [Pexels photo page](https://www.pexels.com/photo/farmer-spreading-fertilizer-in-green-field-32938358/)
+- **Fumigation:** “Man fumigating the plants.” [Pexels photo page](https://www.pexels.com/photo/man-fumigating-the-plants-9280745/)
+- **Pest & Disease Control:** “Farmer spraying pesticides in rural field.” [Pexels photo page](https://www.pexels.com/photo/farmer-spraying-pesticides-in-rural-field-34641330/)
+- **Water Control & Irrigation:** “Efficient irrigation system on a farm field.” [Pexels photo page](https://www.pexels.com/photo/efficient-irrigation-system-on-a-farm-field-34182297/)
 
-Both are listed as free on their Pexels pages. Pexels permits free commercial website use without required attribution under its [license](https://www.pexels.com/license/). The photos are loaded from Pexels’ image CDN; an internet connection is needed to display them. Gradients remain as a visual fallback if an image cannot load.
+The agriculture photos are loaded from Pexels’ image CDN; an internet connection is needed to display them. Gradients remain as a visual fallback if an image cannot load. Pexels permits free commercial website use without required attribution under its [license](https://www.pexels.com/license/).
 
 ## Existing Design & Build images
 

@@ -540,7 +540,6 @@ h2{
         var(--bg);
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
 }
 .band:nth-of-type(even) {
     justify-content: flex-end;
@@ -573,7 +572,6 @@ h2{
         var(--bg);
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
     color: var(--parchment);
     text-align: center;
 }
@@ -868,10 +866,6 @@ textarea.invalid {
     }
     .mission blockquote {
         font-size: 24px;
-    }
-    .band,
-    .cta {
-        background-attachment: scroll;
     }
     .area {
         min-height: 360px;
