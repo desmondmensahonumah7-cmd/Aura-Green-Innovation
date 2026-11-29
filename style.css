@@ -172,7 +172,7 @@ h2{
     padding: 110px 20px;
     background-color: var(--main);
     background-image:
-        linear-gradient(rgba(var(--main-rgb), 0.72), rgba(var(--main-rgb), 0.72)),
+        linear-gradient(rgba(var(--tuxedo-black-rgb), 0.4), rgba(var(--tuxedo-black-rgb), 0.4)),
         var(--bg);
     background-size: cover;
     background-position: center;
@@ -223,15 +223,78 @@ h2{
     height: auto;
 }
 .hero.home {
+    position: relative;
+    isolation: isolate;
     padding-top: 64px;
     padding-bottom: 80px;
-    background-image:
-        linear-gradient(rgba(var(--forest-green-rgb), 0.62), rgba(var(--forest-green-rgb), 0.62)),
-        var(--ag-bg),
-        var(--bg);
-    background-size: cover, 50% 100%, 50% 100%;
-    background-position: center, left center, right center;
+    background-color: var(--pumpkin-orange);
+    background-image: none;
+}
+.hero.home::before,
+.hero.home::after {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background-position: center;
+    background-size: cover;
     background-repeat: no-repeat;
+    content: "";
+}
+.hero.home::before {
+    background-image:
+        linear-gradient(rgba(var(--tuxedo-black-rgb), 0.28), rgba(var(--tuxedo-black-rgb), 0.28)),
+        var(--ag-bg);
+    clip-path: polygon(0 0, 54% 0, 45% 100%, 0 100%);
+}
+.hero.home::after {
+    background-image:
+        linear-gradient(rgba(var(--tuxedo-black-rgb), 0.28), rgba(var(--tuxedo-black-rgb), 0.28)),
+        var(--bg);
+    clip-path: polygon(54.6% 0, 100% 0, 100% 100%, 45.6% 100%);
+}
+.hero.home > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Design & Build: keep the project photo bright and let the copy sit in its own panel. */
+.design-build-page .hero.small {
+    min-height: clamp(400px, 46vw, 560px);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: clamp(24px, 5vw, 68px);
+    background-image:
+        linear-gradient(90deg, rgba(var(--tuxedo-black-rgb), 0.3), rgba(var(--tuxedo-black-rgb), 0) 76%),
+        var(--bg);
+    text-align: left;
+}
+.design-hero-card {
+    max-width: 440px;
+    padding: 30px 32px;
+    border-left: 6px solid var(--pumpkin-orange);
+    border-radius: 10px;
+    background-color: rgba(var(--parchment-rgb), 0.97);
+    box-shadow: 0 12px 32px rgba(var(--tuxedo-black-rgb), 0.2);
+    color: var(--tuxedo-black);
+}
+.design-build-page .design-hero-card h1 {
+    margin-bottom: 10px;
+    color: var(--forest-green);
+}
+.design-build-page .design-hero-card p {
+    max-width: none;
+    margin: 0;
+    color: var(--tuxedo-black);
+}
+.design-service-image {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.design-build-page .card h3 {
+    color: var(--forest-green);
 }
 .hero .tagline {
     margin-bottom: 10px;
@@ -331,7 +394,7 @@ h2{
     color: var(--parchment);
     text-decoration: none;
     background-image:
-        linear-gradient(to top, rgba(var(--main-rgb), 0.97) 0%, rgba(var(--main-rgb), 0.93) 55%, rgba(var(--main-rgb), 0.55) 100%),
+        linear-gradient(to top, rgba(var(--tuxedo-black-rgb), 0.84) 0%, rgba(var(--tuxedo-black-rgb), 0.66) 55%, rgba(var(--tuxedo-black-rgb), 0.24) 100%),
         var(--bg);
     background-size: cover;
     background-position: center;
@@ -543,7 +606,7 @@ h2{
     padding: 56px 20px;
     background-color: var(--main);
     background-image:
-        linear-gradient(rgba(var(--forest-green-rgb), 0.42), rgba(var(--forest-green-rgb), 0.42)),
+        linear-gradient(rgba(var(--tuxedo-black-rgb), 0.25), rgba(var(--tuxedo-black-rgb), 0.25)),
         var(--bg);
     background-size: cover;
     background-position: center;
@@ -575,7 +638,7 @@ h2{
     padding: 80px 20px;
     background-color: var(--main);
     background-image:
-        linear-gradient(rgba(var(--main-rgb), 0.86), rgba(var(--main-rgb), 0.86)),
+        linear-gradient(rgba(var(--tuxedo-black-rgb), 0.62), rgba(var(--tuxedo-black-rgb), 0.62)),
         var(--bg);
     background-size: cover;
     background-position: center;
@@ -872,8 +935,22 @@ textarea.invalid {
         font-size: 21px;
     }
     .hero.home {
-        background-size: cover, 100% 50%, 100% 50%;
-        background-position: center, center top, center bottom;
+        min-height: 620px;
+    }
+    .hero.home::before {
+        clip-path: polygon(0 0, 100% 0, 100% 48%, 0 54%);
+    }
+    .hero.home::after {
+        clip-path: polygon(0 54.8%, 100% 48.8%, 100% 100%, 0 100%);
+    }
+    .design-build-page .hero.small {
+        min-height: 380px;
+        align-items: flex-end;
+        padding: 24px 20px;
+    }
+    .design-hero-card {
+        width: 100%;
+        padding: 24px;
     }
     .mission blockquote {
         font-size: 24px;

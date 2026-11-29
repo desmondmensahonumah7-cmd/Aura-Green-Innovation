@@ -5,10 +5,10 @@
    - It updates itself quietly in the background.
    - It only runs on the live https site (see the end of scripts.js).
 
-   WHEN YOU CHANGE THE SITE: change VERSION below and the ?v=10 numbers on CSS and JS
+   WHEN YOU CHANGE THE SITE: change VERSION below and the ?v=11 numbers on CSS and JS
    links in the HTML, so visitors get the new files. */
 
-const VERSION = 'auragreen-v10';
+const VERSION = 'auragreen-v11';
 
 const PRECACHE = [
     'index.html',
@@ -17,10 +17,10 @@ const PRECACHE = [
     'contact.html',
     '404.html',
     'manifest.webmanifest',
-    'style.css?v=10',
-    'theme.js?v=10',
-    'tracking.js?v=10',
-    'scripts.js?v=10',
+    'style.css?v=11',
+    'theme.js?v=11',
+    'tracking.js?v=11',
+    'scripts.js?v=11',
     'images/homepage-agriculture-feed.jpeg',
     'images/logo-horizontal.webp',
     'images/logo-horizontal.png',
