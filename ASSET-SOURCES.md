@@ -1,5 +1,7 @@
 # Image sources
 
+- **Homepage Agriculture collage:** User-supplied livestock feeding photograph, saved as `images/homepage-agriculture-feed.jpeg` and paired with the existing `images/project-16.jpg` Design & Build photo.
+
 ## Images used for the agriculture sections
 
 - **Crop and farm sections:** “Farmer tending to plants in a sunny agriculture field,” by VINVIVU, 4608 × 2592. Used in the homepage Agriculture card, Agriculture page hero, Crop Production, Fertilizer & Farm Inputs, and the farm contact banner. [Pexels photo page](https://www.pexels.com/photo/farmer-tending-to-plants-in-a-sunny-agriculture-field-35301582/)
